@@ -12,7 +12,7 @@ I'm a researcher and entrepreneur working with medical images and measurements f
 
 ## Selected research
 
-- **Interpreting image classifiers.** My co-authors and I studied explainable AI for classifying chest X-rays in COVID-19 research. [Conference paper, 2021](https://orbi.umons.ac.be/handle/20.500.12907/23901)
-- **Working with agricultural sensors.** Our review follows data through a smart-farming system and compares the technologies researchers can use at each step. [Journal article, 2021](https://orbi.umons.ac.be/handle/20.500.12907/42409)
+- **Interpreting image classifiers.** My co-authors and I studied explainable AI for classifying chest X-rays in COVID-19 research. [International Journal of Computer Assisted Radiology and Surgery, 2021](https://orbi.umons.ac.be/handle/20.500.12907/23901)
+- **Working with agricultural sensors.** Our review follows data through a smart-farming system and compares the technologies researchers can use at each step. [Internet of Things, 2021](https://orbi.umons.ac.be/handle/20.500.12907/42409)
 
 My doctoral training spans engineering sciences and technology at the University of Mons and agronomic sciences and biological engineering at the University of Liège. My master's studies covered computer science, bioengineering and agronomic sciences.
