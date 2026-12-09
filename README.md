@@ -8,6 +8,8 @@ I'm a researcher and entrepreneur working with medical images and measurements f
 
 **AIMER 2027** is an open-source medical imaging workshop. Use the synthetic exercise to annotate an image, segment a region and count objects. Hospital teams can also compare models and run federated studies. [Repository](https://github.com/Smartappli/AIMER_2027) · [Illustrated tour](https://smartappli.github.io/AIMER_2027/en/) · [First exercise](https://github.com/Smartappli/AIMER_2027/blob/main/docs/first-visit.md)
 
+**PyBehaviorLog** helps researchers code behavior from video or live observations. Define an ethogram, mark events on the timeline and export the observations for analysis or exchange with BORIS. [Repository](https://github.com/Smartappli/PyBehaviorLog) · [Import and export guide](https://github.com/Smartappli/PyBehaviorLog/blob/main/docs/compatibility.md)
+
 **ArchiDEAL** brings the DEAL suite together for teams working with connected devices. It connects MQTT ingestion, GPS and sensor storage, service discovery and a web interface. [Repository](https://github.com/Smartappli/ArchiDEAL)
 
 ## Selected research
@@ -16,3 +18,5 @@ I'm a researcher and entrepreneur working with medical images and measurements f
 - **Working with agricultural sensors.** Our review follows data through a smart-farming system and compares the technologies researchers can use at each step. [Internet of Things, 2021](https://orbi.umons.ac.be/handle/20.500.12907/42409)
 
 My doctoral training spans engineering sciences and technology at the University of Mons and agronomic sciences and biological engineering at the University of Liège. My master's studies covered computer science, bioengineering and agronomic sciences.
+
+The original code in this profile repository is licensed under AGPL-3.0-only. Linked projects publish their own licenses. [Profile repository license](https://github.com/Smartappli/smartappli/blob/main/LICENSE)
