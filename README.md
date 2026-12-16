@@ -10,7 +10,7 @@ I'm a researcher and entrepreneur working with medical images and measurements f
 
 **PyBehaviorLog** helps researchers code behavior from video or live observations. Define an ethogram, mark events on the timeline and export the observations for analysis or exchange with BORIS. [Repository](https://github.com/Smartappli/PyBehaviorLog) · [Import and export guide](https://github.com/Smartappli/PyBehaviorLog/blob/main/docs/compatibility.md)
 
-**ArchiDEAL** brings the DEAL suite together for teams working with connected devices. It connects MQTT ingestion, GPS and sensor storage, service discovery and a web interface. [Repository](https://github.com/Smartappli/ArchiDEAL)
+**IoARR** brings the DEAL suite together for teams working with connected devices. It connects MQTT ingestion, GPS and sensor storage, service discovery and a web interface. [Repository](https://github.com/Smartappli/IoARR)
 
 ## Selected research
 
